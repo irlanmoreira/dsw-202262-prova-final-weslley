@@ -1,0 +1,9 @@
+from django.contrib import admin
+
+from .models import Categoria, Inscricao, Oficina, Participante
+
+admin.site.register(Categoria)
+admin.site.register(Oficina)
+admin.site.register(Participante)
+# Item 1b - registre a Inscricao aqui
+

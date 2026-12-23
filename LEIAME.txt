@@ -1,0 +1,8 @@
+SGOficinas
+
+Ligar o sistema:   python manage.py runserver
+Sistema:           http://127.0.0.1:8000/
+Admin:             http://127.0.0.1:8000/admin/
+
+Usuário: aluno
+Senha:   oficina2026
